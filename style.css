@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #8d5524, #3e2723 70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.container {
+    position: relative;
+    overflow: hidden;
+    background: rgba(62, 39, 35, 0.95);
+    padding: 35px;
+    width: 450px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+
+/* Semua isi di atas watermark */
+.container > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* WATERMARK DI BELAKANG */
+.watermark {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 160px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.04); /* sangat halus */
+    pointer-events: none;
+    z-index: 0;
+}
+
+.logo {
+    width: 130px;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 12px;
+    width: 85%;
+    border-radius: 10px;
+    border: none;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px;
+    margin-top: 12px;
+    background: linear-gradient(45deg, #ffb74d, #ffcc80);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.progress-container {
+    width: 100%;
+    background: #6d4c41;
+    height: 10px;
+    border-radius: 10px;
+    margin: 18px 0;
+}
+
+#progress {
+    height: 10px;
+    width: 0%;
+    background: linear-gradient(to right, #ffcc80, #ffd54f);
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+
+.catalog {
+    margin-top: 18px;
+    padding: 18px 20px;
+    background: rgba(255, 255, 255, 0.05); /* lebih soft */
+    border-radius: 18px;
+    display: none;
+    text-align: left;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.08);
+    animation: fadeIn 0.4s ease;
+}
+
+.catalog h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffcc80;
+}
+
+.catalog ul {
+    padding-left: 18px;
+}
+
+.catalog li {
+    margin-bottom: 6px;
+}
